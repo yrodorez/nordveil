@@ -2,6 +2,8 @@
 
 Vite + React, GSAP + ScrollTrigger, Lenis. Корзина в браузере (localStorage), заказы уходят в Telegram через маленькую серверную функцию Vercel. CMS и базы данных нет.
 
+**Демо:** https://nordveil-shop.vercel.app
+
 ## Быстрый старт
 
 ```bash
